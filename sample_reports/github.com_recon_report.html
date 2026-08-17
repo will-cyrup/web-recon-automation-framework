@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recon Report — github.com</title>
+<style>
+  :root {
+    --bg: #0b0f14; --panel: #121821; --border: #26313d;
+    --text: #e6edf3; --muted: #93a1ad; --accent: #4fb3ff;
+    --warn: #ffb454; --good: #57d38c;
+  }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6; margin: 0; padding: 0;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 1.9rem; border-bottom: 2px solid var(--accent); padding-bottom: 12px; }
+  h2 { font-size: 1.3rem; margin-top: 2.2rem; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin-top: 1.4rem; color: var(--muted); }
+  p { color: var(--text); margin: 0.35rem 0; }
+  li { margin-left: 1.2rem; color: var(--text); }
+  table { border-collapse: collapse; width: 100%; margin: 0.8rem 0; }
+  th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; font-size: 0.92rem; }
+  th { background: var(--panel); color: var(--accent); }
+  tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+  pre { background: var(--panel); border: 1px solid var(--border); padding: 14px;
+         border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+  code { background: var(--panel); padding: 2px 5px; border-radius: 4px; font-size: 0.85rem; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 1.6rem 0; }
+  em { color: var(--muted); }
+  details summary { cursor: pointer; color: var(--accent); margin: 0.5rem 0; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Reconnaissance Report — github.com</h1>
+
+<p><em>Generated: 2026-08-16 05:37 UTC</em></p>
+<p><em>Tool: Web Recon Automation Framework v1.0</em></p>
+<p><em>Scope: Passive / publicly available OSINT only. No exploitation, no authentication bypass attempts, no intrusive scanning performed.</em></p>
+
+<hr/>
+
+<h2>1. Executive Summary</h2>
+
+<li><strong>Target:</strong> <code>github.com</code></li>
+<li><strong>Resolved IP:</strong> <code>140.82.113.4</code></li>
+<li><strong>HTTPS reachable:</strong> Yes</li>
+<li><strong>Security header posture:</strong> MODERATE (1 of 6 recommended headers missing)</li>
+<li><strong>TLS certificate status:</strong> Valid, expires in 21 days</li>
+
+<hr/>
+
+<h2>2. WHOIS Registration Information</h2>
+
+<p>> ⚠ WHOIS lookup failed: timed out</p>
+
+<h2>3. DNS Records</h2>
+
+<table>
+<tr><th>Type</th><th>Values</th></tr>
+<tr><td>A</td><td>140.82.114.4</td></tr>
+<tr><td>AAAA</td><td>None found</td></tr>
+<tr><td>MX</td><td>0 github-com.mail.protection.outlook.com.</td></tr>
+<tr><td>NS</td><td>dns1.p08.nsone.net., ns-1707.awsdns-21.co.uk., dns2.p08.nsone.net., ns-421.awsdns-52.com., dns3.p08.nsone.net., ns-1283.awsdns-32.org., dns4.p08.nsone.net., ns-520.awsdns-01.net.</td></tr>
+<tr><td>TXT</td><td>None found</td></tr>
+<tr><td>CNAME</td><td>None found</td></tr>
+</table>
+
+<h2>4. IP Address &amp; Geolocation</h2>
+
+<li><strong>IP Address:</strong> 140.82.113.4</li>
+<li><strong>Geolocation:</strong> Not available (lookup unreachable or rate-limited)</li>
+
+<h2>5. HTTP Response Headers</h2>
+
+<li><strong>Final URL:</strong> https://github.com/</li>
+<li><strong>Status Code:</strong> 200</li>
+<li><strong>Scheme Used:</strong> https</li>
+
+<details><summary>Full raw headers</summary>
+
+<pre><code>date: Sun, 16 Aug 2026 05:37:45 GMT
+<p>content-type: text/html; charset=utf-8</p>
+<p>content-language: en-US</p>
+<p>vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, X-GitHub-Client-Version, Accept-Language, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With</p>
+<p>etag: W/&quot;3c4bdb3d3a8b7c98eabbfe4fb5a6bc66&quot;</p>
+<p>cache-control: max-age=0, private, must-revalidate</p>
+<p>strict-transport-security: max-age=31536000; includeSubdomains; preload</p>
+<p>x-frame-options: deny</p>
+<p>x-content-type-options: nosniff</p>
+<p>x-xss-protection: 0</p>
+<p>referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin</p>
+<p>content-security-policy: default-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src &#x27;self&#x27; uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com edge.fullstory.com rs.fullstory.com; font-src github.githubassets.com; form-action &#x27;self&#x27; github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors &#x27;none&#x27;; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com www.youtube-nocookie.com; img-src &#x27;self&#x27; data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotprodattachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com objects-origin.githubusercontent.com *.githubusercontent.com images.ctfassets.net/8aevphvgewt8/; manifest-src &#x27;self&#x27;; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com assets.ctfassets.net/8aevphvgewt8/ videos.ctfassets.net/8aevphvgewt8/; script-src github.githubassets.com; style-src &#x27;unsafe-inline&#x27; github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/</p>
+<p>server: github.com</p>
+<p>content-encoding: gzip</p>
+<p>accept-ranges: bytes</p>
+<p>set-cookie: _gh_sess=wg5sQD4Q4aG2IGt0GnIJmhvI19%2BmT9%2BLJkVHGYs%2BY9l9pgBc6%2FXE2tKL%2BXZRSNQlxHAAZbgjmfiiTvwSlmFKgcwuztAZ3itiNXM05AJpRRcKnWHyiPjuznSMYoK4XD2wW90Px9krFXLWazvNn17W1VrydnX1%2FS0%2F7Mmm8fspo0EgJAaSc%2FSRtIMJpZ4ZlRSssxEivCQWpDNwwUXqMvHdT2RaBmQIZkVpOtI92MrZiP5lWRWReoXRYC4%2BD2qBPKALqFo0Db%2BuvgemEvO6bMJ2Kg%3D%3D--BlQa7kr1GPLsei3a--vrXngbAYFxaV%2FJ%2BL2mc3%2FA%3D%3D; path=/; HttpOnly; secure; SameSite=Lax, _octo=GH1.1.1685662388.1786858665; expires=Mon, 16 Aug 2027 05:37:45 GMT; domain=.github.com; path=/; secure; SameSite=Lax, logged_in=no; expires=Mon, 16 Aug 2027 05:37:45 GMT; domain=.github.com; path=/; HttpOnly; secure; SameSite=Lax</p>
+<p>x-github-request-id: C005:1F0E31:4A1380:5E8017:6A814CA5</p>
+<p>x-github-edge-region: iad</p>
+<p>transfer-encoding: chunked</p>
+<p></code></pre></p>
+</details>
+
+<h2>6. SSL/TLS Certificate</h2>
+
+<li><strong>Subject:</strong> commonName=github.com</li>
+<li><strong>Issuer:</strong> organizationName=Anthropic, commonName=Egress Gateway SDS Issuing CA (production)</li>
+<li><strong>Valid From:</strong> Aug  8 01:54:34 2026 GMT</li>
+<li><strong>Valid Until:</strong> Sep  7 01:55:34 2026 GMT</li>
+<li><strong>Days Until Expiry:</strong> 21 ⚠ EXPIRING SOON</li>
+<li><strong>Subject Alternative Names:</strong> github.com</li>
+
+<h2>7. robots.txt &amp; sitemap.xml</h2>
+
+<h3>robots.txt</h3>
+<pre><code># If you would like to crawl GitHub contact us via https://support.github.com?tags=dotcom-robots
+<h1>We also provide an extensive API: https://docs.github.com</h1>
+<p>User-agent: bingbot</p>
+<p>Disallow: /ekansa/Open-Context-Data</p>
+<p>Disallow: /ekansa/opencontext-*</p>
+<p>Disallow: /account-login</p>
+<p>Disallow: */tarball/</p>
+<p>Disallow: */zipball/</p>
+<p>Disallow: /Explodingstuff/</p>
+<p>Disallow: /copilot/</p>
+<p>Disallow: /copilot/c/</p>
+
+<p>User-agent: adidxbot</p>
+<p>Disallow: /ekansa/Open-Context-Data</p>
+<p>Disallow: /ekansa/opencontext-*</p>
+<p>Disallow: /account-login</p>
+<p>Disallow: */tarball/</p>
+<p>Disallow: */zipball/</p>
+<p>Disallow: /Explodingstuff/</p>
+<p>Disallow: /copilot/</p>
+<p>Disallow: /copilot/c/</p>
+
+<p>User-agent: BingPreview</p>
+<p>Disallow: /ekansa/Open-Context-Data</p>
+<p>Disallow: /ekansa/opencontext-*</p>
+<p>Disallow: /account-login</p>
+<p>Disallow: */tarball/</p>
+<p>Disallow: */zipball/</p>
+<p>Disallow: /Explodingstuff/</p>
+<p>Disallow: /copilot/</p>
+<p>Disallow: /copilot/c/</p>
+
+<p>User-agent: baidu</p>
+<p>crawl-delay: 1</p>
+
+
+<p>User-agent: *</p>
+
+<p>Disallow: /*/*/pulse</p>
+<p>Disallow: /*/*/projects</p>
+<p>Disallow: /*/*/forks</p>
+<p>Disallow: /*/*/issues/new</p>
+<p>Disallow: /*/*/milestones/new</p>
+<p>Disallow: /*/*/issues/search</p>
+<p>Disallow: /*/*/commits/</p>
+<p>Disallow: /*/*/branches</p>
+<p>Disallow: /*/*/contributors</p>
+<p>Disallow: /*/*/tags</p>
+<p>Disallow: /*/*/stargazers</p>
+<p>Disallow: /*/*/watchers</p>
+<p>Disallow: /*/*/network</p>
+<p>Disallow: /*/*/graphs</p>
+<p>Disallow: /*/*/compare</p>
+
+<p>Disallow: /*/tree/</p>
+<p>Disallow: /gist/</p>
+<p>Disallow: /*/download</p>
+<p>Disallow: /*/revisions</p>
+<p>Disallow: /*/commits/*?author</p>
+<p>Disallow: /*/commits/*?path</p>
+<p>Disallow: /*/comments</p>
+<p>Disallow: /*/archive/</p>
+<p>Disallow: /*/blame/</p>
+<p>Disallow: /*/raw/</p>
+<p>Disallow: /*/cache/</p>
+<p>Disallow: /.git/</p>
+<p>Disallow: */.git/</p>
+<p>Disallow: /*.git$</p>
+<p>Disallow: /search/advanced</p>
+<p>Disallow: /search$</p>
+<p>Disallow: /*q=</p>
+<p>Disallow: /*.atom$</p>
+
+<p>Disallow: /ekansa/Open-Context-Data</p>
+<p>Disallow: /ekansa/opencontext-*</p>
+<p>Disallow: */tarball/</p>
+<p>Disallow: */zipball/</p>
+
+<p>Disallow: /*source=*</p>
+<p>Disallow: /*ref_cta=*</p>
+<p>Disallow: /*plan=*</p>
+<p>Disallow: /*return_to=*</p>
+<p>Disallow: /*ref_loc=*</p>
+<p>Disallow: /*setup_organization=*</p>
+<p>Disallow: /*source_repo=*</p>
+<p>Disallow: /*ref_page=*</p>
+<p>Disallow: /*source=*</p>
+<p>Disallow: /*referrer=*</p>
+<p>Disallow: /*report=*</p>
+<p>Disallow: /*author=*</p>
+<p>Disallow: /*since=*</p>
+<p>Disallow: /*until=*</p>
+<p>Disallow: /*commits?author=*</p>
+<p>Disallow: /*report-abuse?report=*</p>
+<p>Disallow: /*tab=*</p>
+<p>Allow: /*?tab=achievements&amp;achievement=*</p>
+
+<p>Disallow: /account-login</p>
+<p>Disallow: /Explodingstuff/</p>
+
+<p>Disallow: /copilot/</p>
+<p>Disallow: /copilot/c/</p>
+<p></code></pre></p>
+
+<h3>sitemap.xml</h3>
+<li>Not found or inaccessible (status: 406).</li>
+
+<h2>8. Security Observations</h2>
+
+<p>The following is a passive review of HTTP security headers against the OWASP Secure Headers Project recommendations. This is <strong>not</strong> a vulnerability scan or penetration test finding — it flags the *absence* of defense-in-depth headers, not confirmed exploitability.</p>
+
+<h3>Missing Recommended Headers</h3>
+
+<table>
+<tr><th>Header</th><th>Risk if Missing</th></tr>
+<tr><td><code>Permissions-Policy</code></td><td>Without this, the site does not explicitly restrict browser features (camera, geolocation, etc) for embedded/third-party content.</td></tr>
+</table>
+
+<p><strong>Headers correctly configured:</strong> Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy</p>
+
+<h3>Server / Technology Banner Exposure</h3>
+
+<li><code>Server: github.com</code></li>
+
+<p><em>Exposing exact server/framework versions gives an attacker a head start narrowing down known CVEs for that specific version.</em></p>
+
+<hr/>
+
+<p><em>This report was generated automatically using only publicly available information (WHOIS, DNS, HTTP, and TLS data). It is intended as a pre-engagement reconnaissance summary and should be reviewed by a qualified analyst before any further testing.</em></p>
+</div>
+</body>
+</html>
